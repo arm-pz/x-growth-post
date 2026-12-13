@@ -6,6 +6,8 @@ An agent skill that drafts X (Twitter) launch posts for open-source dev tools: a
 npx skills add arm-pz/x-growth-post
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/x-growth-post
+
 Or copy this folder into your agent's skills directory (`~/.claude/skills/`, `.agents/skills/`, `.cursor/skills/`). It needs `python3` (standard library only) if you want the package checker.
 
 Check it loaded: the skill `x-growth-post` appears in your agent's skill list.
